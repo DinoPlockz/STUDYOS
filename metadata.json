@@ -1,0 +1,6 @@
+{
+  "name": "STUDYOS",
+  "description": "Không gian học tập cá nhân theo phong cách Dark Mode tối giản để quản lý tài liệu, mục tiêu, lộ trình và công việc hàng ngày.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
